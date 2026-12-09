@@ -1,0 +1,6 @@
+[
+{"id":"vila-inicial","nome":"Vila Inicial","encontros":false},
+{"id":"rota-verdejante-1","nome":"Rota Verdejante 1","encontros":true,"chanceEncontro":0.3},
+{"id":"caverna-das-brasas","nome":"Caverna das Brasas","encontros":true,"chanceEncontro":0.3},
+{"id":"cidade-de-cristal","nome":"Cidade de Cristal","encontros":false,"centroDeCura":true,"loja":true,"ginasio":true}
+]
